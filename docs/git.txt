@@ -8,3 +8,6 @@
 3.Difference between Git and GitHub?
 -git is a version control system- a tool 
 -GitHub is a platform to host GitHub repositories.
+
+Three git commands learned:
+git add, git command, git status
