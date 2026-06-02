@@ -1,0 +1,10 @@
+1.What is Git?
+ -Git is a version control system used to track the changes in code.
+
+2.Why Git is useful?
+ -It helps in tracking history, resolve collaboration conflict, multiple developers can work on different features using branches,
+  can also rollback to previous state if bug occurs and gives transparency.
+
+3.Difference between Git and GitHub?
+-git is a version control system- a tool 
+-GitHub is a platform to host GitHub repositories.
